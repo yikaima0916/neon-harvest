@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#08091b">
+  <title>NEON HARVEST</title>
+  <link rel="icon" href="data:,">
+  <style>
+    html, body { height: 100%; margin: 0; overflow: hidden; background: #08091b; }
+    body { display: grid; place-items: center; }
+    canvas {
+      display: block;
+      width: min(100vw, calc(100vh * 16 / 9));
+      height: min(100vh, calc(100vw * 9 / 16));
+      touch-action: none;
+      user-select: none;
+    }
+    canvas[data-screen="play"] { cursor: none; }
+    canvas[data-screen="title"], canvas[data-screen="end"] { cursor: pointer; }
+  </style>
+</head>
+<body>
+  <canvas id="arena" width="960" height="540" aria-label="Neon Harvest, arcade arena shooter" aria-describedby="controls">
+    Neon Harvest requires a browser with Canvas 2D.
+  </canvas>
+  <p id="controls" hidden>Press Space or click to start. Use WASD or arrow keys to move, aim with the mouse, and fire with Space or left click. Shift or right click releases a charged Nova. Press P or Escape to pause, R to restart, and M to mute.</p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
